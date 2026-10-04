@@ -6,6 +6,6 @@ package main
 
 import (
 	_ "github.com/BurntSushi/toml"
-	_ "github.com/pilebones/go-udev"
+	_ "github.com/pilebones/go-udev/netlink"
 	_ "github.com/sstallion/go-hid"
 )
